@@ -4,12 +4,19 @@
   "sourceURL": "https://raw.githubusercontent.com/alexuvebe/Alex-Store/main/apps.json",
   "apps": [
     {
-      "name": "Alex_UveBe",
+      "name": "UveBeGram",
       "bundleIdentifier": "com.alexuvebe.telegram",
-      "developerName": "Alex_UveBe",
+      "developerName": "UveBeGram",
       "subtitle": "Telegram personalizado para SideStore",
-      "localizedDescription": "Versión de prueba de Alex_UveBe. SideStore debe firmar la IPA con tu Apple ID.",
+      "localizedDescription": "Cliente Telegram UveBeGram. SideStore debe firmar la IPA con tu Apple ID.",
       "versions": [
+        {
+          "version": "13.2",
+          "buildVersion": "1",
+          "date": "2026-12-05T17:50:43Z",
+          "size": 94197277,
+          "downloadURL": "https://github.com/alexuvebe/Alex-Store/releases/download/uvebegram-13.2-6b1448682a25a1c71c7e4306/UveBeGram.ipa"
+        },
         {
           "version": "13.2",
           "buildVersion": "1",
