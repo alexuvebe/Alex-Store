@@ -12,6 +12,13 @@
       "versions": [
         {
           "version": "13.2",
+          "buildVersion": "2",
+          "date": "2026-12-08T20:59:20Z",
+          "size": 94369475,
+          "downloadURL": "https://github.com/alexuvebe/Alex-Store/releases/download/uvebegram-existing-13-2-build-2-ded8cef806/UveBeGram.ipa"
+        },
+        {
+          "version": "13.2",
           "buildVersion": "1",
           "date": "2026-12-08T19:55:20Z",
           "size": 94199417,
